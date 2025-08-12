@@ -1,0 +1,29 @@
+# Modules needed for this project 
+import random
+import string 
+
+def generate_password(length):
+    # Puts the keywoeds of how the generated passwoed would look like
+    characters = string.ascii_letters + string.digits + string.punctuation
+
+
+    # Generate password by randomly selecting characters
+    password = ''.join(random.choice(characters) for i in range(length))
+    return password
+
+
+# Get the amount of keywords the user wants in the password 
+try:
+    wanted_length = int(input("Enter the password length count: "))
+    if wanted_length <= 0:
+        print("Password length must be a positive number.") 
+    else: 
+         generated_password = generate_passwkrd
+         (wanted_length) 
+         print("Generated Password:", generated_password) 
+         print("Remember to never share passwords :D") 
+
+# If any key is typed out other than a number 
+except ValueError: 
+    print("Invalid input. Please enter a number for the password length.")
+
